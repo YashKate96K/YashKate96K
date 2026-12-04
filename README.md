@@ -5,9 +5,12 @@
 ---
 
 ### 🛠️ Tech Stack
-- **Languages:** Python, JavaScript, Java, HTML5, CSS3
-- **AI / ML:** TensorFlow, Keras, EfficientNet, OpenCV, RAG (Retrieval-Augmented Generation), Jupyter Notebook
-- **Web & Backend:** Flask, REST APIs, Docker, Git & GitHub
+- **Languages:** Python, Java, JavaScript, SQL, HTML5, CSS3
+- **AI / ML:** TensorFlow, Keras, Scikit-learn, EfficientNet, YOLOv8, OpenCV, NLP
+- **Generative AI:** LangChain, RAG, LLM APIs, Groq, Vector Search, BM25, Prompt Engineering
+- **Web & Backend:** Flask, Django, REST APIs, React.js
+- **Data & Analytics:** Pandas, NumPy, Matplotlib, Power BI, Jupyter Notebook
+- **Tools & Platforms:** Git, GitHub, Docker, MySQL, GitHub Actions, Google Colab
 
 ---
 
