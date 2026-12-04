@@ -19,7 +19,7 @@
 | [**Telangana Scholarship RAG**](https://github.com/YashKate96K/telangana-scholarship-rag) | Retrieval-Augmented Generation (RAG) assistant for querying scholarship information. | Python, Jupyter Notebook |
 | [**Chemical Equipment Parameter Visualizer**](https://github.com/YashKate96K/Chemical-Equipment-Parameter-Visualizer) | Data processing and parameter visualization tool for chemical equipment metrics. | Python |
 | [**Human Team Foundation Website**](https://github.com/YashKate96K/human-team-foundation-website-https-ssi-bank-management.windsurf.build-) | Volunteer registration and admin web application built for Human Team Foundation NGO. | HTML, CSS, JavaScript |
-| [**NGO Resource Site**](https://github.com/YashKate96K/NGO-Resource-Site) | Web platform for organizing and sharing NGO resources. | JavaScript |
+| [**Daily Job Alert Agent**](https://github.com/YashKate96K/Daily-Job-Alert-Agent) | Autonomous Python AI agent using Groq LLM, Tavily search, and GitHub Actions to search, filter, and email daily AI/ML and SDE internship alerts. | Python, Groq, Tavily, GitHub Actions |
 
 ---
 
