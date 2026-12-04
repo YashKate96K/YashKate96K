@@ -31,3 +31,4 @@
 
 ### 📫 Connect
 - **GitHub:** [github.com/YashKate96K](https://github.com/YashKate96K)
+- **LinkedIn:** [linkedin.com/in/yash-kate-785598280](https://www.linkedin.com/in/yash-kate-785598280/)
