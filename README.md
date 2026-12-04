@@ -23,5 +23,11 @@
 
 ---
 
+### 🏆 Problem Solving
+- **LeetCode:** 500+ DSA questions solved
+- **CodeChef:** 3★ Rated
+
+---
+
 ### 📫 Connect
 - **GitHub:** [github.com/YashKate96K](https://github.com/YashKate96K)
