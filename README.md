@@ -20,7 +20,7 @@
 | [**Chemical Equipment Parameter Visualizer**](https://github.com/YashKate96K/Chemical-Equipment-Parameter-Visualizer) | Data processing and parameter visualization tool for chemical equipment metrics. | Python |
 | [**Human Team Foundation Website**](https://github.com/YashKate96K/human-team-foundation-website-https-ssi-bank-management.windsurf.build-) | Volunteer registration and admin web application built for Human Team Foundation NGO. | HTML, CSS, JavaScript |
 | [**Daily Job Alert Agent**](https://github.com/YashKate96K/Daily-Job-Alert-Agent) | Autonomous Python AI agent using Groq LLM, Tavily search, and GitHub Actions to search, filter, and email daily AI/ML and SDE internship alerts. | Python, Groq, Tavily, GitHub Actions |
-
+| [**AI-Based Road Damage Detection**](https://github.com/YashKate96K/Road-Damage-Detection) | YOLOv8-based road damage detection system that identifies potholes, cracks, and other road surface defects, with repair cost estimation and report generation. | Python, YOLOv8, OpenCV, Flask |
 ---
 
 ### 🏆 Problem Solving
